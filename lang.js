@@ -13,6 +13,11 @@ const VI = {
     'contact.mail': 'Email:',
     'contact.cv': 'Xem CV của tôi (PDF, tiếng Anh)',
 
+    'certs.title': 'Chứng chỉ',
+    'certs.ibm.date': 'Tháng 12/2026',
+    'certs.ibm.desc': '10 khóa học và một dự án tổng kết (capstone) về xây dựng ứng dụng AI tạo sinh: RAG, cơ sở dữ liệu vector, AI đa phương thức, AI agent và hệ thống đa agent với LangChain, LangGraph, CrewAI, AutoGen, BeeAI và MCP.',
+    'certs.verify': 'Xác minh chứng chỉ',
+
     'skills.title': 'Kỹ năng',
     'skills.ai': 'AI',
     'skills.dev': 'Phát triển phần mềm',
