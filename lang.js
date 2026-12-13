@@ -14,6 +14,9 @@ const VI = {
     'contact.cv': 'Xem CV của tôi (PDF, tiếng Anh)',
 
     'skills.title': 'Kỹ năng',
+    'skills.ai': 'AI',
+    'skills.dev': 'Phát triển phần mềm',
+    'skills.data': 'Dữ liệu & công cụ',
 
     'projects.title': 'Dự án',
     'projects.featured': 'Nổi bật',

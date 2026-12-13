@@ -345,3 +345,15 @@ footer {
     font-style: italic;
     color: #bbb;
 }
+
+/* Skills: grouped lists with small headings, tighter rows */
+.my-skills h3 {
+    margin: 16px 0 4px;
+    font-size: 1rem;
+    color: #ccc;
+}
+
+.my-skills li {
+    margin: 2px 0;
+    padding: 4px 10px;
+}
